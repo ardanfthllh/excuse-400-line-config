@@ -26,6 +26,9 @@ function validate(text: string): void {
   if (text.includes("\n") || text.includes("\r")) {
     throw new Error("entry must be a single line");
   }
+  if (text.includes("\t") || text.includes("  ")) {
+    throw new Error("entry must not contain tabs or double spaces");
+  }
   const lower = text.toLowerCase();
   for (const required of ["ai agent", "400 lines", "hello world"]) {
     if (!lower.includes(required)) {
