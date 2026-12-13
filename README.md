@@ -45,6 +45,6 @@ cat /tmp/excuse-out/entry.txt
 ```
 
 `main.ts` validates the line before writing: 1-300 characters (the
-kit gate), a single line, and the agent, the 400 lines, and hello
-world all mentioned. It uses only the Node standard library and no
-network.
+kit gate; this entry is 132), a single line, and the agent, the 400
+lines, and hello world all mentioned. It uses only the Node standard
+library and no network.
